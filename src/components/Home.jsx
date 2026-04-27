@@ -2,7 +2,6 @@ import { useTypewriter, Cursor } from "react-simple-typewriter";
 import { motion } from "framer-motion";
 import Reveal from "./Reveal";
 import ShinyButton from "./ShinyButton";
-import { Facss3, FaHtml5, FaJs, FaReact, FaNodeJs } from "react-icons/fa"; // Simplified imports for background icons matching installed version
 
 export default function Home() {
   const [text] = useTypewriter({

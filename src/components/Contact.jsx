@@ -3,7 +3,6 @@ import emailjs from "emailjs-com";
 import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaDownload } from "react-icons/fa";
 import { motion } from "framer-motion";
 import Reveal from "./Reveal";
-import ShinyButton from "./ShinyButton";
 
 export default function Contact() {
   const formRef = useRef(null);

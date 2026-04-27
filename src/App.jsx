@@ -9,7 +9,6 @@ import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ScrollProgress from "./components/ScrollProgress";
-import { motion } from "framer-motion";
 
 function App() {
   const [darkMode, setDarkMode] = useState(true);

@@ -1,6 +1,3 @@
-import { useState, useEffect } from "react";
-import { motion } from "framer-motion";
-
 export default function Footer() {
     return (
         <footer className="bg-white/10 dark:bg-gray-900/10 backdrop-blur-lg border-t border-white/20 py-8 text-center">
